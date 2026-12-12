@@ -1638,6 +1638,19 @@ h4,
     padding: 0 !important;
   }
 
+  /* A page with a print sheet prints only that sheet: hide everything that is
+     neither the sheet, inside it, nor one of its ancestors. */
+  body:has(.creco-print-sheet) *:not(:has(.creco-print-sheet)):not(.creco-print-sheet):not(.creco-print-sheet *) {
+    display: none !important;
+  }
+
+  body:has(.creco-print-sheet) *:has(.creco-print-sheet) {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+  }
+
   .creco-print-sheet,
   .creco-print-sheet * {
     color: #111 !important;

@@ -24,7 +24,7 @@ Unlike RAG systems that retrieve raw document chunks at query time, knowledge is
 
 ## Topics
 
-- [[legal-framework]] — Understanding the Public Benefits Organizations legal framework
+- [[legal-framework]] — Understanding the Public Benefit Organizations legal framework
 - [[registration]] — How to register a Public Benefit Organization
 - [[bestowment]] — Bestowment of Public Benefit Organization status
 - [[international-pbos]] — International PBOs and exempt organizations

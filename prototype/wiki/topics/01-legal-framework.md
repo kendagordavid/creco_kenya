@@ -1,6 +1,6 @@
 ---
 slug: legal-framework
-title: "Understanding the Public Benefits Organizations Legal Framework in Kenya"
+title: "Understanding the Public Benefit Organizations Legal Framework in Kenya"
 order: 1
 lead: "The Public Benefits Organizations Act, 2013 — “the Act” for short — fundamentally changed how Kenya regulates civil society organizations (CSOs). Rather than treating CSOs primarily as entities to be controlled, the Act establishes an enabling legal framework that recognizes the…"
 tags:
@@ -19,7 +19,7 @@ source_documents:
     url: /documents/pbo-regulations-2026.pdf
 ---
 
-# Understanding the Public Benefits Organizations Legal Framework in Kenya
+# Understanding the Public Benefit Organizations Legal Framework in Kenya
 
 ## What is the Public Benefits Organizations Act, 2013 and Who Does It Apply To?
 

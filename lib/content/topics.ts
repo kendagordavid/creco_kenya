@@ -6,7 +6,7 @@ export type TopicCopy = {
 
 export const EN_TOPIC_COPY: Record<string, TopicCopy> = {
   "legal-framework": {
-    title: "Understanding the Public Benefits Organizations Legal Framework in Kenya",
+    title: "Understanding the Public Benefit Organizations Legal Framework in Kenya",
     tags: ["PBO Act", "PBO Regulations", "public benefit organization", "legal framework"],
   },
   registration: {

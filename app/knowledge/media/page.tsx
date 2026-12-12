@@ -1,6 +1,7 @@
-import Image from "next/image";
+import { MediaGallery, type MediaGalleryItem } from "@/components/MediaGallery";
 import { PageHero } from "@/components/PageHero";
-import { CRECO_GRAPHICS } from "@/lib/content/graphics";
+import { ALL_CRECO_GRAPHICS, TOPIC_GRAPHICS } from "@/lib/content/graphics";
+import { EN_TOPIC_COPY, SW_TOPIC_COPY } from "@/lib/content/topics";
 import { getServerTranslations } from "@/lib/i18n/server";
 
 export const metadata = {
@@ -8,8 +9,21 @@ export const metadata = {
 };
 
 export default async function MediaGalleryPage() {
-  const { t } = await getServerTranslations();
-  const graphics = Object.values(CRECO_GRAPHICS);
+  const { locale, t } = await getServerTranslations();
+  const topicCopy = locale === "sw" ? SW_TOPIC_COPY : EN_TOPIC_COPY;
+  const topicEntries = Object.entries(TOPIC_GRAPHICS);
+
+  // Each graphic links to the first topic page that shows it.
+  const items: MediaGalleryItem[] = ALL_CRECO_GRAPHICS.map((graphic) => {
+    const slug = topicEntries.find(([, graphics]) => graphics.includes(graphic))?.[0];
+    const title = slug ? topicCopy[slug]?.title : undefined;
+    return {
+      src: graphic.src,
+      title: graphic.title,
+      alt: graphic.alt,
+      topic: slug && title ? { href: `/knowledge/topics/${slug}`, title } : undefined,
+    };
+  });
 
   return (
     <>
@@ -20,23 +34,7 @@ export default async function MediaGalleryPage() {
       />
       <section className="creco-section">
         <div className="creco-container">
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {graphics.map((item) => (
-              <article key={item.src} className="creco-card overflow-hidden">
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  width={640}
-                  height={480}
-                  className="h-48 w-full object-cover"
-                />
-                <div className="p-5">
-                  <h2 className="text-lg font-bold text-creco-black dark:text-foreground">{item.title}</h2>
-                  <p className="mt-2 text-sm text-creco-muted">{item.alt}</p>
-                </div>
-              </article>
-            ))}
-          </div>
+          <MediaGallery items={items} />
         </div>
       </section>
     </>

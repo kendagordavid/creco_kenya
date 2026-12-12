@@ -1151,6 +1151,13 @@ export const en = {
     faqCategories: "FAQ categories",
     questionsCount: "{count} questions",
     toolkitsMedia: "Toolkits & media",
+    mediaViewer: {
+      close: "Close",
+      previous: "Previous",
+      next: "Next",
+      counter: "{current} of {total}",
+      relatedTopic: "Read the topic: {topic}",
+    },
     filters: {
       all: "All",
       guides: "PBO Framework Summaries",

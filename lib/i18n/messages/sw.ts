@@ -1155,6 +1155,13 @@ export const sw: Dictionary = {
     faqCategories: "Jamii za Maswali Yanayoulizwa Mara kwa Mara",
     questionsCount: "Maswali {count}",
     toolkitsMedia: "Zana na vyombo vya habari",
+    mediaViewer: {
+      close: "Funga",
+      previous: "Iliyotangulia",
+      next: "Inayofuata",
+      counter: "{current} kati ya {total}",
+      relatedTopic: "Soma mada: {topic}",
+    },
     filters: {
       all: "Zote",
       guides: "Muhtasari wa Mfumo wa PBO",
